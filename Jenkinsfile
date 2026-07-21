@@ -12,7 +12,7 @@ pipelie {
                 echo 'here i am building docker image'
             }
         }
-         stage('Test'){
+        stage('Test'){
             steps{
                 echo 'here i am testing the declaration'
             }
