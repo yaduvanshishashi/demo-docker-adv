@@ -17,5 +17,10 @@ pipeline {
                 echo 'here i am testing the declaration'
             }
         }
+        stage('Test webhooks'){
+            steps{
+                echo 'here i am testing the github webhooks'
+            }
+        }
     }
 }
