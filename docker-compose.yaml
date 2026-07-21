@@ -1,0 +1,19 @@
+# it is used to manage multiple containers to build & it's lifecycle
+
+version: '3.9'
+
+services:
+  frontend:
+    build: ./frontend
+    ports: 
+      - "80:80"
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+
+  mongo:
+    image: mongo:latest
+    ports: 
+      - "27017:27017"
